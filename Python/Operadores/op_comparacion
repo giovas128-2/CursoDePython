@@ -1,0 +1,19 @@
+a = 2
+b = 3
+if a > b :
+    print("a es mayor que b")
+elif a < b :
+    print("a es menor que b")    
+elif a == b :
+    print("a es igual que b")
+else :
+    print("No tiene sentido")
+
+age = 17
+if age <= 17:
+    print(f"Luis tiene {age} años y no puede fumar")
+elif age >= 18:
+    print(f"Luis tiene {age} años y si puede fumar")
+else:
+    print("que pedo")
+    
